@@ -1,0 +1,34 @@
+*https://visionandlanguage.net/VIST/
+*https://github.com/lichengunc/vist_api/
+*https://github.com/yiling-chen/flickr-cropping-dataset/
+*https://github.com/JunjieHu/ReCo-RL?tab=readme-ov-file
+*https://github.com/zmmalakan/SSID-Dataset
+# all paper link:: https://github.com/passerby233/Collection-of-Visual-Storytelling-StoryNLP
+
+*other papers::
+first model which introduce story telling:: [https://proceedings.neurips.cc/paper_files/paper/2015/file/17e62166fc8586dfa4d1bc0e1742c08b-Paper.pdf]
+yu et al(sota on storytelling):: [https://arxiv.org/pdf/1708.02977]
+https://aclanthology.org/P19-1658.pdf vist post editing
+
+*task related storytelling::::::
+topic related https://aclanthology.org/2020.coling-main.204.pdf
+emotion related https://www.microsoft.com/en-us/research/wp-content/uploads/2020/01/emotion-reinforced-visual-storytelling-camera-ready.pdf?utm_source=chatgpt.com
+
+*pro models(mostly transformer based):::::
+https://www.researchgate.net/publication/342544221_Knowledge-Enriched_Visual_Storytelling/figures?lo=1 kg story
+https://arxiv.org/pdf/2504.19267  vist gpt
+https://arxiv.org/html/2508.14045v1 caption to storytelling
+https://arxiv.org/pdf/2012.02128 bert + lstm
+https://arxiv.org/pdf/2102.02963 MCMS + BART
+
+**encoder-cnn-lstm or decoder - lstm (increasing order of meteor score)
+[https://arxiv.org/pdf/1604.03968] Huang et al(vist dataset introduceed)
+https://arxiv.org/pdf/1806.00738 our main paper
+https://arxiv.org/pdf/1805.10973 glac net
+https://www.scitepress.org/Papers/2021/103143/103143.pdf camt
+https://arxiv.org/pdf/1909.12401 Hierarchical Approach for Visual Storytelling(HCBNET)
+https://aclanthology.org/W19-8102.pdf Incorporating Textual Evidence in Visual Storytelling
+https://arxiv.org/pdf/2002.00774 hide and tail
+break
+https://arxiv.org/pdf/2210.02762 use of vit model
+https://arxiv.org/pdf/1907.03240
